@@ -1,12 +1,19 @@
-# ABE 管理台 — 公开版本
+# Original abe — 公开版本
 
 面向 vivo `com.vivo.abe` 的 LSPosed 管理模块。
 
+- 应用名称：`Original abe`
 - 包名：`io.github.xlaxy.abeprobe`
-- 当前公开版本：`1.4.17` / versionCode `51`
+- 当前公开版本：`1.4.18` / versionCode `52`
 - 目标：`com.vivo.abe`（uid 1000）
 - 设备基线：vivo PD2436 / Android 17 / API 37
 - 框架：LSPosed 2.2.2 / API 102
+
+## 当前发布
+
+- APK：`Original-abe-v1.4.18.apk`
+- Release：<https://github.com/Xposed-Modules-Repo/io.github.xlaxy.abeprobe/releases/tag/52-1.4.18>
+- 问题反馈：<https://github.com/Xposed-Modules-Repo/io.github.xlaxy.abeprobe/issues>
 
 ## 功能
 
@@ -20,12 +27,6 @@
 - 安全备份 / 恢复；
 - 自动运行、状态与日志管理。
 
-## 当前发布
-
-- APK：`Original-abe-v1.4.17.apk`
-- Release：<https://github.com/Xposed-Modules-Repo/io.github.xlaxy.abeprobe/releases/tag/51-1.4.17>
-- 问题反馈：<https://github.com/Xposed-Modules-Repo/io.github.xlaxy.abeprobe/issues>
-
 ## 说明
 
 - 模块不申请 `INTERNET` 权限，不上传数据；
@@ -33,6 +34,7 @@
 - 不做 hosts、VPN、iptables、全局 DNS 修改；
 - 备份和日志均为本地明文，请自行保护；
 - 当前公开版对应 ABE 5.x 旧接口；ABE 5.13.2.11 的 Hook 适配仍在分析中，后续版本会单独发布。
+- 本版本仅重命名 APK/应用显示名为 `Original abe`，功能与 1.4.17 保持一致。
 
 ## 关注
 
