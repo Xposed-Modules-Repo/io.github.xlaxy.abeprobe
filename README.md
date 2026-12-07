@@ -20,6 +20,12 @@
 - 安全备份 / 恢复；
 - 自动运行、状态与日志管理。
 
+## 当前发布
+
+- APK：`Original-abe-v1.4.17.apk`
+- Release：<https://github.com/Xposed-Modules-Repo/io.github.xlaxy.abeprobe/releases/tag/51-1.4.17>
+- 问题反馈：<https://github.com/Xposed-Modules-Repo/io.github.xlaxy.abeprobe/issues>
+
 ## 说明
 
 - 模块不申请 `INTERNET` 权限，不上传数据；
