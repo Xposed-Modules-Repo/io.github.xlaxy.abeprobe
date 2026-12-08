@@ -4,7 +4,7 @@
 
 - 应用名称：`Original abe`
 - 包名：`io.github.xlaxy.abeprobe`
-- 当前版本：`2.0.0` / versionCode `54`
+- 当前版本：`2.1.0` / versionCode `56`
 - 目标：`com.vivo.abe`（uid 1000）
 - 模块 API：modern libxposed **API 101**（兼容 LSPosed 2.2.2 运行时 API 102，非 legacy）
 - 定位：通用 ABE 管理台；PD2436 仅为首台验证设备
@@ -43,3 +43,4 @@
 - 不修改 hosts、VPN、iptables 或全局 DNS；
 - 备份和日志为本地明文，请自行保护；
 - 支持 PD2436 / Android 17 / LSPosed 2.2.2 验证环境。
+
